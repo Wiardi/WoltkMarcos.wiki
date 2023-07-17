@@ -6,7 +6,7 @@ Currently, I have the following macros:
 * GoingHome.lua  
 * PowerInfusion.lua
 
-## GoingHome.Lua
+## GoingHome.lua
 As a Shaman has multiple options to go to the inn which is your home. This macro is made to have one button which uses the optimal option to GoingHome. This can be extended, for example with the [Ring of the Kirin Tor](https://www.wowhead.com/wotlk/item=44935/ring-of-the-kirin-tor)
 
 ## PowerInfusion.lua
